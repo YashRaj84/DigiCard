@@ -480,8 +480,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your-email@example.com
+- GitHub: Yash Raj(https://github.com/YashRaj84)
+- Email: yash26988412@example.com
 
 ## 🙏 Acknowledgments
 
@@ -497,4 +497,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Made with ❤️ by [Your Name](https://github.com/your-username)
+Made with ❤️ by Yash Raj(https://github.com/YashRaj84)
